@@ -1,0 +1,30 @@
+# Bu dosyaya tabloyu Word / Docs / Excel'den olduğu gibi yapıştırabilirsin.
+# Unity'de "Dosyalardan yükle + çalıştır" düğmesine basınca yeniden okunur (derleme gerekmez).
+
+C TİPİ ASTEROİT
+Ana asteroid parametreleri
+Parametre	Değer
+Asteroid çapı	100 m
+Yoğunluk	1.300 kg/m³
+Toplam kütle	680.678.400 kg
+Parça sayısı	12
+Çarpma açısı	45°
+Başlangıç yüksekliği	100 km
+Ay yerçekimi	1,62 m/s²
+Parçalar arası başlangıç mesafesi	2,5 km
+Toplam zincir uzunluğu	Yaklaşık 27,57 km
+
+C tipi parçaların parametreleri
+Parça	Çap (m)	Yoğunluk (kg/m³)	Kütle (kg)	Hız (km/s)	Krater çapı (km)
+C1	58,87	1.300	138.913.959	15	1,61
+C2	54,69	1.300	111.131.171	20	1,72
+C3	50,98	1.300	90.294.074	25	1,79
+C4	48,20	1.300	76.402.680	30	1,86
+C5	45,09	1.300	62.511.279	35	1,89
+C6	41,48	1.300	48.619.885	40	1,86
+C7	39,37	1.300	41.674.188	45	1,89
+C8	37,10	1.300	34.728.491	50	1,88
+C9	34,42	1.300	27.782.795	55	1,85
+C10	31,28	1.300	20.837.091	60	1,78
+C11	29,44	1.300	17.364.242	65	1,77
+C12	24,83	1.300	10.418.545	70	1,59
